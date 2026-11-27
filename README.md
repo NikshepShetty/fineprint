@@ -4,9 +4,7 @@ A contract and invoice risk platform built as a portfolio project to demonstrate
 
 It predicts payment delay risk on invoices and clause risk on contracts and lets you ask questions about your documents through a chat agent that grounds its answers in real predictions.
 
-This is a prototype built to show the pipeline and technical skills behind it working end to end, not a finished product. It comes pre-loaded with a fixed set of generated contracts and invoices, and there is no way to upload your own documents yet.
-
-**Live demo:** https://fineprint-api.salmonsmoke-ca0895bc.uksouth.azurecontainerapps.io
+This is a prototype built to show the pipeline and technical skills behind it working end to end, not a finished product. It comes pre-loaded with a fixed set of generated contracts and invoices and there is no way to upload your own documents yet.
 
 ![CI](https://github.com/NikshepShetty/fineprint/actions/workflows/ci.yml/badge.svg)
 ![Deploy](https://github.com/NikshepShetty/fineprint/actions/workflows/cd.yml/badge.svg)
@@ -15,7 +13,7 @@ This is a prototype built to show the pipeline and technical skills behind it wo
 
 I built RAG systems and automation tools for clients while working at the University of Hertfordshire. As that work belongs to the clients, I cannot show those projects here.
 
-FinePrint is a project I built from scratch, using synthetic data and on my own time, to showcase the skills and tools I have used while working at the university. It covers the same areas, including data pipelines, machine learning, RAG and agents and cloud deployment, while giving me a project that I can share publicly.
+FinePrint is a project I built from scratch, using synthetic data and on my own time, to showcase the skills and tools I have used while working at the university. It covers the same areas, including data pipelines, machine learning, RAG, agents and cloud deployment, while giving me a project that I can share publicly.
 
 ## What it does
 
